@@ -1,0 +1,8 @@
+{
+  "list_files": "Inspect one directory in the workspace before choosing files to read. Output is bounded; reduce scope when needed.",
+  "read_file": "Read existing UTF-8 file content in the workspace before explaining or editing it. Check truncation before treating a result as complete.",
+  "write_file": "Create or replace a workspace text file after approval. Preserve unrelated content; existing files require overwrite=true. Publication is atomic.",
+  "run_command": "Run an argv list in the workspace after approval. Prefer rg for searches and appropriate checks for validation. Inspect stdout, stderr, exit status, and timeout. No implicit shell; not sandboxed.",
+  "web_fetch": "Read a public webpage or text URL using an HTTP request. Returns readable text, title, final source URL and links. Use this when the user supplies a URL; cite the source and report truncation or access failures. No JavaScript browser.",
+  "web_search": "Search the internet for current information and sources. Returns titles, URLs and snippets. Fetch relevant pages with web_fetch before detailed claims; cite sources. If the provider blocks access, report the error honestly."
+}

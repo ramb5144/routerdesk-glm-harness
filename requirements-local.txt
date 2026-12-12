@@ -1,0 +1,3 @@
+# Existing verified install: native arm64 Python with the Metal backend enabled.
+llama-cpp-python==0.3.36
+jinja2>=3.1.6,<4
